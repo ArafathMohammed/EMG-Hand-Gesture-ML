@@ -1,2 +1,6 @@
 emg_env/
 emg_env/
+*.pem
+*.key
+*.pem
+*.crt
